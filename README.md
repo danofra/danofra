@@ -1,74 +1,161 @@
-<!-- Banner -->
-<p align="center">
-  <img src="imgbanner.png" alt="Banner">
-</p>
+<div align="center">
 
-<!-- About Me -->
-<h1 align="center"><tt>Chi sono 🚀</tt></h1>
-<p>Sono uno sviluppatore full stack con una fervente passione per la tecnologia. Competente sia nel frontend che nel backend, mi specializzo nell'uso di HTML5, CSS3, JavaScript, Java, Spring e SQL per creare applicazioni web robuste e performanti. Amo creare interfacce dinamiche con React e gestire lo stato dell'applicazione con Redux. Oltre al lavoro, trovo ispirazione nella musica 🎵 e nello sport 🏀.</p>
+  <img src="./assets/banner.svg" width="100%" alt="danofra — Liborio Daniele Frasca, Full Stack Developer" />
 
-<!-- Skills -->
-<h1 align="center"><tt>Competenze 👨🏻‍💻</tt></h1>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=18&amp;duration=2800&amp;pause=1200&amp;color=E84B65&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=Ruby+%26+Ruby+on+Rails;JavaScript+%7C+Bootstrap+5+%7C+SCSS;PostgreSQL+%7C+MongoDB+%7C+ClickHouse" alt="Ruby, Rails, JavaScript e database" />
 
-<!-- Frontend -->
-<h3>Frontend 💻</h3>
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E54D27?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-3899D6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/Bootstrap-8112FA?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
-  <img src="https://img.shields.io/badge/Sass-CF649A?style=for-the-badge&logo=sass&logoColor=white" alt="Sass">
-  <img src="https://img.shields.io/badge/JavaScript-FDCD01?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/React-00D8FE?style=for-the-badge&logo=react&logoColor=white" alt="React">
-  <img src="https://img.shields.io/badge/Create%20React%20App-09D3AC?logo=createreactapp&logoColor=fff&style=for-the-badge" alt="Create_react_app">
-  <img src="https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=fff&style=for-the-badge" alt="NPM">
-  <img src="https://img.shields.io/badge/Yarn-2C8EBB?logo=yarn&logoColor=fff&style=for-the-badge" alt="Yarn">
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
-  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux">
-  <img src="https://img.shields.io/badge/Vercel-000?logo=vercel&logoColor=fff&style=for-the-badge" alt="Vercel">
-  <img src="https://img.shields.io/badge/Netlify-00C7B7?logo=netlify&logoColor=fff&style=for-the-badge" alt="Netlify">
-</p>
+  <a href="https://www.linkedin.com/in/dano-fra"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
+  <a href="https://liboriodanielefrasca.netlify.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&amp;logo=netlify&amp;logoColor=00C7B7" /></a>
+  <a href="mailto:frascaliboriodaniele@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&amp;logo=gmail&amp;logoColor=F75A72" /></a>
 
-<!-- Backend -->
-<h3>Backend 🛠️</h3>
-<p>
-  <img src="https://img.shields.io/badge/Java-e5302c?style=for-the-badge&logo=data:image/png;base64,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&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/Spring_Boot-71AD51?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?logo=springsecurity&logoColor=fff&style=for-the-badge" alt="Spring_security">
-  <img src="https://img.shields.io/badge/JSON%20Web%20Tokens-000?logo=jsonwebtokens&logoColor=fff&style=for-the-badge" alt="Web_token">
-  <img src="https://img.shields.io/badge/Hibernate-BCAE79?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate">
-  <img src="https://img.shields.io/badge/Cloudinary-3448C5?logo=cloudinary&logoColor=fff&style=for-the-badge" alt="Cloudinary">
-  <img src="https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=fff&style=for-the-badge" alt="Postman">
-  <img src="https://img.shields.io/badge/Ruby-CC342D?logo=ruby&logoColor=fff&style=for-the-badge" alt="Ruby">
-<img src="https://img.shields.io/badge/Ruby_on_Rails-CC0000?logo=rubyonrails&logoColor=fff&style=for-the-badge" alt="Ruby on Rails">
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Koyeb-121212?logo=koyeb&logoColor=fff&style=for-the-badge" alt="Koyeb">
-</p>
+</div>
 
-<!-- Office -->
-<h3>Office 📈</h3>
-<p>
-  <img src="https://img.shields.io/badge/Microsoft%20Word-2B579A?logo=microsoftword&logoColor=fff&style=for-the-badge" alt="Microsoft Word">
-<img src="https://img.shields.io/badge/Microsoft%20Excel-217346?logo=microsoftexcel&logoColor=fff&style=for-the-badge" alt="Microsoft Excel">
-<img src="https://img.shields.io/badge/Microsoft%20PowerPoint-B7472A?logo=microsoftpowerpoint&logoColor=fff&style=for-the-badge" alt="Microsoft PowerPoint">
-<img src="https://img.shields.io/badge/Microsoft%20Access-A4373A?logo=microsoftaccess&logoColor=fff&style=for-the-badge" alt="Microsoft Access">
-<img src="https://img.shields.io/badge/Trello-0052CC?logo=trello&logoColor=fff&style=for-the-badge" alt="Trello">
-</p>
+## &gt; whoami
 
-<!-- Editors -->
-<h3>Editors 📝</h3>
-<p>
-  <img src="https://img.shields.io/badge/Visual%20Studio%20Code-0165A9?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="Visual Studio Code">
-  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white" alt="IntelliJ IDEA">
-  <img src="https://img.shields.io/badge/RubyMine-8E2F3B?style=for-the-badge&logo=rubymine&logoColor=white" alt="RubyMine">
-  <img src="https://img.shields.io/badge/WebStorm-000000?style=for-the-badge&logo=webstorm&logoColor=white" alt="WebStorm">
-</p>
+Ciao! Sono **Liborio Daniele Frasca**, alias **Dano**, uno sviluppatore Full Stack dalla Sicilia 🇮🇹.
 
+Il cuore del mio stack è **Ruby on Rails**: lavoro sul backend, sulla gestione dei dati e sul frontend per costruire applicazioni web funzionali, curate e manutenibili.
 
-<!-- Contact -->
-<h1 align="center"><tt>Contatti 📞</tt></h1>
-<p>Puoi contattarmi tramite:</p>
-<p>
-  <a href="mailto:frascaliboriodaniele@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/dano-fra"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
+Mi appassiona ciò che succede dietro un'interfaccia, dai dati alla logica applicativa. Fuori dal codice, musica e sport sono due delle mie passioni. 🎵 🏀
+
+```ruby
+module Danofra
+  PROFILE = {
+    name:      "Liborio Daniele Frasca",
+    location:  "Sicilia, Italia",
+    role:      "Full Stack Developer",
+    backend:   %w[Ruby Rails],
+    frontend:  %w[JavaScript Bootstrap5 CSS SCSS],
+    databases: %w[PostgreSQL MongoDB ClickHouse],
+    bundler:   "esbuild",
+    interests: %w[Music Basketball Technology]
+  }.freeze
+end
+```
+
+---
+
+## 💎 My core stack
+
+<div align="center">
+
+  <h3>Backend</h3>
+
+  <img alt="Ruby" src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&amp;logo=ruby&amp;logoColor=white" />
+  <img alt="Ruby on Rails" src="https://img.shields.io/badge/Ruby_on_Rails-D30001?style=for-the-badge&amp;logo=rubyonrails&amp;logoColor=white" />
+
+  <h3>Frontend</h3>
+
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E" />
+  <img alt="Bootstrap 5" src="https://img.shields.io/badge/Bootstrap_5-161B22?style=for-the-badge&amp;logo=bootstrap&amp;logoColor=B392F0" />
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-161B22?style=for-the-badge&amp;logo=css&amp;logoColor=AC8BF3" />
+  <img alt="SCSS" src="https://img.shields.io/badge/SCSS-161B22?style=for-the-badge&amp;logo=sass&amp;logoColor=F49AC1" />
+
+  <h3>Data &amp; Database</h3>
+
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&amp;logo=postgresql&amp;logoColor=8AB4F8" />
+  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-161B22?style=for-the-badge&amp;logo=mongodb&amp;logoColor=66D17A" />
+  <img alt="ClickHouse" src="https://img.shields.io/badge/ClickHouse-161B22?style=for-the-badge&amp;logo=clickhouse&amp;logoColor=FFCC01" />
+
+  <h3>Build tooling</h3>
+
+  <img alt="esbuild" src="https://img.shields.io/badge/esbuild-161B22?style=for-the-badge&amp;logo=esbuild&amp;logoColor=FFCF00" />
+
+</div>
+
+<details>
+  <summary><b>Altre tecnologie e strumenti</b></summary>
+  <br>
+
+  ![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26)
+  ![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6)
+  ![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB)
+  ![Redux](https://img.shields.io/badge/Redux-161B22?style=flat-square&logo=redux&logoColor=986BE9)
+  ![Java](https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=FFFFFF)
+  ![Spring Boot](https://img.shields.io/badge/Spring_Boot-161B22?style=flat-square&logo=springboot&logoColor=6DB33F)
+  ![Spring Security](https://img.shields.io/badge/Spring_Security-161B22?style=flat-square&logo=springsecurity&logoColor=6DB33F)
+  ![Hibernate](https://img.shields.io/badge/Hibernate-161B22?style=flat-square&logo=hibernate&logoColor=FFFFFF)
+  ![JWT](https://img.shields.io/badge/JWT-161B22?style=flat-square&logo=jsonwebtokens&logoColor=FFFFFF)
+  ![Vite](https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=646CFF)
+  ![npm](https://img.shields.io/badge/npm-161B22?style=flat-square&logo=npm&logoColor=CB3837)
+  ![Yarn](https://img.shields.io/badge/Yarn-161B22?style=flat-square&logo=yarn&logoColor=2C8EBB)
+  ![Postman](https://img.shields.io/badge/Postman-161B22?style=flat-square&logo=postman&logoColor=FF6C37)
+  ![Cloudinary](https://img.shields.io/badge/Cloudinary-161B22?style=flat-square&logo=cloudinary&logoColor=FFFFFF)
+  ![Vercel](https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=FFFFFF)
+  ![Netlify](https://img.shields.io/badge/Netlify-161B22?style=flat-square&logo=netlify&logoColor=00C7B7)
+  ![Koyeb](https://img.shields.io/badge/Koyeb-161B22?style=flat-square&logo=koyeb&logoColor=FFFFFF)
+  ![RubyMine](https://img.shields.io/badge/RubyMine-161B22?style=flat-square&logo=rubymine&logoColor=FFFFFF)
+  ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-161B22?style=flat-square&logo=intellijidea&logoColor=FFFFFF)
+  ![WebStorm](https://img.shields.io/badge/WebStorm-161B22?style=flat-square&logo=webstorm&logoColor=FFFFFF)
+
+</details>
+
+---
+
+## 🗂️ Selected public projects
+
+<div align="center">
+
+| Repository | Tecnologia |
+| :--- | :--- |
+| [**Tombola natalizia**](https://github.com/danofra/Tombola-natalizia) | JavaScript |
+| [**Lista della spesa**](https://github.com/danofra/Lista-della-spesa) | CSS |
+| [**Travel Sicily**](https://github.com/danofra/Travel-sicily) | HTML |
+
+<a href="https://github.com/danofra?tab=repositories"><img src="https://img.shields.io/badge/Explore_my_repositories-161B22?style=for-the-badge&amp;logo=github&amp;logoColor=F75A72" alt="Tutti i repository" /></a>
+
+</div>
+
+---
+
+## 📈 GitHub activity
+
+<div align="center">
+
+<a href="https://github.com/danofra">
+  <img width="58%" src="https://github-readme-stats.vercel.app/api?username=danofra&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=0D1117&amp;title_color=F75A72&amp;text_color=D8DDE5&amp;icon_color=F75A72&amp;border_color=60303A" alt="Statistiche GitHub di danofra" />
+</a>
+<a href="https://github.com/danofra?tab=repositories">
+  <img width="37%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danofra&amp;layout=compact&amp;langs_count=6&amp;bg_color=0D1117&amp;title_color=F75A72&amp;text_color=D8DDE5&amp;border_color=60303A" alt="Linguaggi nei repository pubblici" />
+</a>
+
+<br><br>
+
+<a href="https://github.com/danofra">
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=danofra&amp;bg_color=0D1117&amp;title_color=F75A72&amp;color=D8DDE5&amp;line=E42D48&amp;point=FF8FA3&amp;area=true&amp;area_color=8C2740&amp;border_color=60303A&amp;radius=12&amp;custom_title=Contribution%20activity" alt="Grafico dell'attività GitHub negli ultimi 31 giorni" />
+</a>
+
+</div>
+
+<sub>Le statistiche riflettono i dati disponibili nei repository pubblici e non misurano il livello di competenza.</sub>
+
+<!--
+  SNAKE ANIMATION — dopo il primo completamento del workflow
+  "Ruby contribution snake", rimuovi esclusivamente i delimitatori
+  del commento HTML intorno al blocco seguente.
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danofra/danofra/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danofra/danofra/output/snake.svg" />
+    <img width="100%" alt="Snake animato delle contribuzioni GitHub di danofra" src="https://raw.githubusercontent.com/danofra/danofra/output/snake.svg" />
+  </picture>
+</div>
+
+-->
+
+---
+
+<div align="center">
+
+  ### Let's build something together.
+
+  <a href="https://www.linkedin.com/in/dano-fra">LinkedIn</a> ·
+  <a href="https://liboriodanielefrasca.netlify.app/">Portfolio</a> ·
+  <a href="mailto:frascaliboriodaniele@gmail.com">Email</a>
+
+  <br><br>
+
+  <sub>Built with curiosity. Powered by Ruby. 💎</sub>
+
+</div>
