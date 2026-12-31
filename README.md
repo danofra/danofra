@@ -1,5 +1,8 @@
 <p>
-  <img src="./assets/hero.png" width="100%" alt="Liborio Daniele Frasca — Full Stack Developer. Ruby on Rails, Web Development and Data." />
+  <picture>
+    <source media="(max-width: 520px)" srcset="./assets/hero-mobile.png" />
+    <img src="./assets/hero.png" width="100%" alt="Liborio Daniele Frasca — Full Stack Developer. Ruby on Rails, Web Development and Data." />
+  </picture>
 </p>
 
 <p align="center">
@@ -9,21 +12,19 @@
   <a href="https://github.com/danofra?tab=repositories"><img src="./assets/profile-repositories.png" width="136" height="44" alt="Repositories" /></a>
 </p>
 
-## <img src="./assets/about.png" width="20" height="20" alt="" /> About me
-
-I'm a **Full Stack Developer** focused on building web applications with **Ruby and Ruby on Rails**.
-
-I work across backend logic, database management and responsive user interfaces using JavaScript, Bootstrap 5 and SCSS. I value clean, maintainable code and a thoughtful user experience.
-
-📍 Sicily, Italy
-
 ## <img src="./assets/stack-heading.png" width="20" height="20" alt="" /> Core tech stack
 
-<img src="./assets/profile-core-stack.png" width="100%" alt="Backend: Ruby, Ruby on Rails. Frontend: JavaScript, Bootstrap 5, CSS, SCSS. Data and databases: PostgreSQL, MongoDB, ClickHouse. Build tooling: esbuild." />
+<picture>
+  <source media="(max-width: 520px)" srcset="./assets/profile-core-stack-mobile.png" />
+  <img src="./assets/profile-core-stack.png" width="100%" alt="Backend: Ruby, Ruby on Rails. Frontend: JavaScript, Bootstrap 5, CSS, SCSS. Data and databases: PostgreSQL, MongoDB, ClickHouse. Build tooling: esbuild." />
+</picture>
 
 ## <img src="./assets/stack-heading.png" width="20" height="20" alt="" /> Additional technologies & development tools
 
-<img src="./assets/profile-additional-stack.png" width="100%" alt="Frontend: HTML5, TypeScript, React, Redux. Backend and Security: Java, Spring Boot, Spring Security, Hibernate, JWT. Development tools: Vite, npm, Yarn, Postman. Editors and IDEs: RubyMine, Visual Studio Code, IntelliJ IDEA, WebStorm. Cloud and deployment: Cloudinary, Heroku, AWS." />
+<picture>
+  <source media="(max-width: 520px)" srcset="./assets/profile-additional-stack-mobile.png" />
+  <img src="./assets/profile-additional-stack.png" width="100%" alt="Frontend: HTML5, TypeScript, React, Redux. Backend and Security: Java, Spring Boot, Spring Security, Hibernate, JWT. Development tools: Vite, npm, Yarn, Postman. Editors and IDEs: RubyMine, Visual Studio Code, IntelliJ IDEA, WebStorm. Cloud and deployment: Cloudinary, Heroku, AWS." />
+</picture>
 
 ## <img src="./assets/activity.png" width="20" height="20" alt="" /> GitHub activity
 

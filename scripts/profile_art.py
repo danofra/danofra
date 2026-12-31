@@ -202,20 +202,43 @@ def icon_tile(draw, kind, x, y, size, color=BLUE):
     icon(draw, kind, x + padding, y + padding, size - 2 * padding, color)
 
 
-def hero():
-    image = backdrop(WIDTH, 340, hero=True)
+def hero(compact=False):
+    width, height = (720, 340) if compact else (WIDTH, 364)
+    image = backdrop(width, height, hero=True)
     draw = ImageDraw.Draw(image, 'RGBA')
-    glass(draw, (24, 24, 1175, 315), 25)
-    for offset in (0, 65, 130):
-        draw.polygon(((825 + offset, 0), (895 + offset, 0),
-                      (1050 + offset, 340), (975 + offset, 340)), fill=(144, 196, 253, 31))
-    draw.line(((54, 80), (54, 55), (79, 55)), fill='#87BDEA', width=2)
-    label(draw, (74, 77), '@danofra', 20, BLUE, bold=True)
-    label(draw, (72, 120), 'Liborio Daniele Frasca', 56, bold=True)
-    label(draw, (74, 194), 'Full Stack Developer', 28, BLUE)
-    label(draw, (74, 248), 'Ruby on Rails  ·  Web Development  ·  Data', 19, MUTED)
-    draw.line(((74, 282), (404, 282)), fill=(149, 194, 240, 108), width=2)
-    return rounded(image, 27)
+    for radius in (115, 163, 211, 259):
+        x, y = width - 113, height - 90
+        draw.ellipse((x - radius, y - radius, x + radius, y + radius),
+                     outline=(128, 222, 243, 48), width=1)
+    glass(draw, (24, 24, width - 25, height - 25), 25)
+
+    left = 54 if compact else 64
+    draw.rounded_rectangle((left, 57, left + 149, 98), 20,
+                           fill=(12, 31, 52, 205), outline=(169, 210, 252, 107))
+    draw.ellipse((left + 14, 73, left + 23, 82), fill='#7FE1DB')
+    label(draw, (left + 34, 78), '@danofra', 20, BLUE, anchor='lm')
+    label(draw, (left, 121), 'Liborio Daniele Frasca', 54 if compact else 61, bold=True)
+    label(draw, (left + 1, 202), 'Full Stack Developer', 34, BLUE)
+    draw.rounded_rectangle((left + 1, 260, left + 33, 263), 2, fill='#7FE1DB')
+    label(draw, (left + 1, 281), 'Ruby on Rails  ·  Web Development  ·  Data', 23, MUTED)
+
+    if not compact:
+        draw.rounded_rectangle((835, 54, 1131, 309), 21, fill=(9, 22, 38, 199),
+                               outline=(152, 209, 250, 116))
+        draw.line(((872, 96), (872, 268)), fill=(127, 225, 219, 122), width=2)
+        for i, (name, kind, color) in enumerate((
+            ('JavaScript', 'code', '#F6D64D'),
+            ('Ruby on Rails', 'gem', '#FE8298'),
+            ('PostgreSQL', 'database', '#7FE1DB'),
+        )):
+            y = 73 + i * 75
+            draw.rounded_rectangle((890, y, 1112, y + 67), 13, fill=(121, 177, 229, 35),
+                                   outline=(167, 213, 250, 72))
+            draw.line(((872, y + 33), (890, y + 33)), fill=color, width=2)
+            draw.ellipse((868, y + 29, 876, y + 37), fill=color)
+            icon_tile(draw, kind, 903, y + 14, 38, color)
+            label(draw, (953, y + 34), name, 23, anchor='lm')
+    return rounded(image, 30)
 
 
 def stack_panel(draw, group, x, y, width, height, columns=2):
@@ -228,25 +251,27 @@ def stack_panel(draw, group, x, y, width, height, columns=2):
     for i, name in enumerate(technologies):
         left = x + 23 + (i % columns) * (pill_width + 12)
         top = y + 86 + (i // columns) * 58
-        draw.rounded_rectangle((left, top, left + pill_width, top + 50), 11,
-                               '#142137', outline=(147, 176, 224, 82))
         mark, color = TECH[name]
+        draw.rounded_rectangle((left, top, left + pill_width, top + 50), 11,
+                               '#111E33', outline=(147, 176, 224, 96))
+        draw.rounded_rectangle((left + 1, top + 12, left + 3, top + 38), 1, fill=color)
         icon_tile(draw, mark, left + 8, top + 6, 38, color)
         label(draw, (left + 55, top + 25), name, 21, anchor='lm')
     if caption:
         label(draw, (x + 23, y + 155), caption, 17, MUTED)
 
 
-def stack(groups, heights):
-    image = backdrop(WIDTH, 2 * INSET + sum(heights) + GAP * (len(heights) - 1))
+def stack(groups, heights, compact=False):
+    width, groups_per_row = (640, 1) if compact else (WIDTH, 2)
+    image = backdrop(width, 2 * INSET + sum(heights) + GAP * (len(heights) - 1))
     draw = ImageDraw.Draw(image, 'RGBA')
     y = INSET
     for row, height in enumerate(heights):
-        pair = groups[row * 2:row * 2 + 2]
-        columns = 2 if len(pair) == 2 else len(pair[0][2])
-        width = COLUMN if len(pair) == 2 else WIDTH - 2 * INSET
-        for column, group in enumerate(pair):
-            stack_panel(draw, group, INSET + column * (COLUMN + GAP), y, width, height, columns)
+        row_groups = groups[row * groups_per_row:(row + 1) * groups_per_row]
+        columns = 2 if compact or len(row_groups) == 2 else len(row_groups[0][2])
+        panel_width = COLUMN if len(row_groups) == 2 else width - 2 * INSET
+        for column, group in enumerate(row_groups):
+            stack_panel(draw, group, INSET + column * (panel_width + GAP), y, panel_width, height, columns)
         y += height + GAP
     return rounded(image, 27)
 
@@ -308,9 +333,13 @@ def save_png(image, path):
 
 def generate_static(assets):
     save_png(hero(), assets / 'hero.png')
+    save_png(hero(compact=True), assets / 'hero-mobile.png')
     save_png(stack(CORE, (210, 210)), assets / 'profile-core-stack.png')
+    save_png(stack(CORE, (195, 210, 210, 195), compact=True), assets / 'profile-core-stack-mobile.png')
     save_png(stack(ADDITIONAL, (270, 210, 150)), assets / 'profile-additional-stack.png')
+    save_png(stack(ADDITIONAL, (210, 270, 210, 210, 210), compact=True),
+             assets / 'profile-additional-stack-mobile.png')
     for slug, name, symbol, accent in BUTTONS:
         save_png(button(name, symbol, accent), assets / f'profile-{slug}.png')
-    for filename, symbol in (('about', 'about'), ('stack-heading', 'layers'), ('activity', 'activity')):
+    for filename, symbol in (('stack-heading', 'layers'), ('activity', 'activity')):
         save_png(heading_icon(symbol), assets / f'{filename}.png')
