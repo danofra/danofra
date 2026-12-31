@@ -4,53 +4,24 @@
 
   <br>
 
-  <a href="https://liboriodanielefrasca.netlify.app/"><strong>Portfolio</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/dano-fra"><strong>LinkedIn</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:frascaliboriodaniele@gmail.com"><strong>Email</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/danofra?tab=repositories"><strong>Repositories</strong></a>
+  <a href="https://liboriodanielefrasca.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-162A43?style=for-the-badge&amp;logo=netlify&amp;logoColor=77D8E6" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/dano-fra"><img src="https://img.shields.io/badge/LinkedIn-162A43?style=for-the-badge&amp;logo=linkedin&amp;logoColor=8DCAFF" alt="LinkedIn" /></a>
+  <a href="mailto:frascaliboriodaniele@gmail.com"><img src="https://img.shields.io/badge/Email-162A43?style=for-the-badge&amp;logo=gmail&amp;logoColor=F2A5AD" alt="Email" /></a>
+  <a href="https://github.com/danofra?tab=repositories"><img src="https://img.shields.io/badge/Repositories-162A43?style=for-the-badge&amp;logo=github&amp;logoColor=E3EBF6" alt="Repositories" /></a>
 
 </div>
 
-## About me
+## <img src="./assets/about.svg" width="22" height="22" alt="" /> About me
 
 I'm a **Full Stack Developer** focused on building web applications with **Ruby and Ruby on Rails**.
 
 I work across the application stack, from backend logic and data management to responsive user interfaces using JavaScript, Bootstrap 5 and SCSS. I value clean, maintainable code and a thoughtful user experience.
 
-Based in Sicily, Italy.
+📍 Sicily, Italy
 
-## Core tech stack
+## <img src="./assets/stack-heading.svg" width="22" height="22" alt="" /> Core tech stack
 
 <img src="./assets/stack.svg" width="100%" alt="Backend: Ruby, Ruby on Rails. Frontend: JavaScript, Bootstrap 5, CSS, SCSS. Data and databases: PostgreSQL, MongoDB, ClickHouse. Build tooling: esbuild." />
-
-<div align="center">
-
-  <br>
-
-  <img src="https://cdn.simpleicons.org/ruby/CC342D/E77D87" height="34" width="34" alt="Ruby" title="Ruby" />
-  &nbsp;
-  <img src="https://cdn.simpleicons.org/rubyonrails/D30001/E77D87" height="34" width="34" alt="Ruby on Rails" title="Ruby on Rails" />
-  &nbsp;
-  <img src="https://cdn.simpleicons.org/javascript/B59A00/F7DF1E" height="34" width="34" alt="JavaScript" title="JavaScript" />
-  &nbsp;
-  <img src="https://cdn.simpleicons.org/bootstrap/7952B3/B392F0" height="34" width="34" alt="Bootstrap 5" title="Bootstrap 5" />
-  &nbsp;
-  <img src="https://cdn.simpleicons.org/css/663399/AC8BF3" height="34" width="34" alt="CSS" title="CSS" />
-  &nbsp;
-  <img src="https://cdn.simpleicons.org/sass/CC6699/F49AC1" height="34" width="34" alt="SCSS" title="SCSS" />
-  &nbsp;
-  <img src="https://cdn.simpleicons.org/postgresql/4169E1/8AB4F8" height="34" width="34" alt="PostgreSQL" title="PostgreSQL" />
-  &nbsp;
-  <img src="https://cdn.simpleicons.org/mongodb/36813A/66D17A" height="34" width="34" alt="MongoDB" title="MongoDB" />
-  &nbsp;
-  <img src="https://cdn.simpleicons.org/clickhouse/AC7900/FFCC01" height="34" width="34" alt="ClickHouse" title="ClickHouse" />
-  &nbsp;
-  <img src="https://cdn.simpleicons.org/esbuild/AD7500/FFCF00" height="34" width="34" alt="esbuild" title="esbuild" />
-
-</div>
 
 <details>
   <summary>Full technology stack and development tools</summary>
@@ -72,7 +43,7 @@ Based in Sicily, Italy.
 
 </details>
 
-## GitHub activity
+## <img src="./assets/activity.svg" width="22" height="22" alt="" /> GitHub activity
 
 <div align="center">
 
@@ -85,11 +56,11 @@ Based in Sicily, Italy.
 
 </div>
 
-<sub>Based on available public GitHub data; repository language usage is not a measure of proficiency.</sub>
+<sub>Public repository activity and language distribution.</sub>
 
-## Selected work
+## <img src="./assets/projects.svg" width="22" height="22" alt="" /> Projects & contact
 
-Explore my [portfolio](https://liboriodanielefrasca.netlify.app/) and [public repositories](https://github.com/danofra?tab=repositories).
+Explore my [portfolio](https://liboriodanielefrasca.netlify.app/) and [public repositories](https://github.com/danofra?tab=repositories), or [get in touch](mailto:frascaliboriodaniele@gmail.com).
 
 ---
 
