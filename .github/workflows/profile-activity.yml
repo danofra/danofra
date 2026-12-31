@@ -9,8 +9,7 @@ on:
       - '.github/workflows/profile-activity.yml'
       - 'scripts/refresh_profile.py'
 
-permissions:
-  contents: write
+permissions: {}
 
 concurrency:
   group: profile-activity
@@ -18,9 +17,14 @@ concurrency:
 
 jobs:
   refresh:
+    if: github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          ref: ${{ github.event.repository.default_branch }}
       - name: Generate public GitHub activity card
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

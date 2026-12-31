@@ -31,7 +31,7 @@ I work across backend logic, database management and responsive user interfaces 
 
 <div align="center">
   <a href="https://github.com/danofra?tab=repositories"><img src="./assets/repositories-v3.png" width="32%" alt="Explore public repositories" /></a>
-  <a href="https://github.com/danofra#js-contribution-activity"><img src="./assets/contributions-v3.png" width="32%" alt="View GitHub contributions" /></a>
+  <a href="https://github.com/danofra?tab=overview"><img src="./assets/contributions-v3.png" width="32%" alt="View GitHub contributions on the profile overview" /></a>
 </div>
 
 ## Projects & contact
