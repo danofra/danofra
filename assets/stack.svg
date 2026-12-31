@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title description">
+  <title id="title">Core technology stack</title>
+  <desc id="description">Backend: Ruby and Ruby on Rails. Frontend: JavaScript, Bootstrap 5, CSS, SCSS. Databases: PostgreSQL, MongoDB, ClickHouse. Build tooling: esbuild.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101829"/><stop offset="1" stop-color="#101E35"/></linearGradient>
+    <radialGradient id="blue"><stop stop-color="#315B9E" stop-opacity=".52"/><stop offset="1" stop-color="#315B9E" stop-opacity="0"/></radialGradient>
+    <radialGradient id="teal"><stop stop-color="#148097" stop-opacity=".45"/><stop offset="1" stop-color="#148097" stop-opacity="0"/></radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A1BDE4" stop-opacity=".17"/><stop offset="1" stop-color="#7CA7E0" stop-opacity=".055"/></linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#BFD6FF" stop-opacity=".42"/><stop offset="1" stop-color="#8DA7C8" stop-opacity=".16"/></linearGradient>
+    <clipPath id="frame"><rect width="1200" height="440" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)" font-family="DejaVu Sans, Arial, sans-serif">
+    <rect width="1200" height="440" fill="url(#bg)"/>
+    <ellipse cx="260" cy="56" rx="550" ry="390" fill="url(#blue)"/>
+    <ellipse cx="1110" cy="350" rx="490" ry="305" fill="url(#teal)"/>
+    <!-- Backend -->
+    <g transform="translate(24 24)">
+      <rect width="564" height="185" rx="20" fill="url(#glass)" stroke="url(#border)" stroke-width="1.4"/>
+      <rect x="22" y="22" width="44" height="44" rx="13" fill="#294567" stroke="#7BA6D0" stroke-opacity=".35"/>
+      <g transform="translate(32 34)" fill="none" stroke="#9FD6FF" stroke-width="1.8" stroke-linejoin="round"><rect width="24" height="9" rx="2"/><rect y="13" width="24" height="9" rx="2"/><path d="M5 4.5h2M5 17.5h2"/></g>
+      <text x="82" y="50" fill="#BDDFFD" font-size="20" font-weight="600">Backend</text>
+      <rect x="23" y="94" width="126" height="45" rx="12" fill="#0C172A" fill-opacity=".86" stroke="#CD6777" stroke-opacity=".45"/>
+      <circle cx="41" cy="116.5" r="5" fill="#E57A8C"/>
+      <text x="56" y="124" fill="#F2F6FC" font-size="20" font-weight="500">Ruby</text>
+      <rect x="161" y="94" width="233" height="45" rx="12" fill="#0C172A" fill-opacity=".86" stroke="#CD6777" stroke-opacity=".45"/>
+      <circle cx="179" cy="116.5" r="5" fill="#E57A8C"/>
+      <text x="194" y="124" fill="#F2F6FC" font-size="20" font-weight="500">Ruby on Rails</text>
+    </g>
+    <!-- Frontend -->
+    <g transform="translate(612 24)">
+      <rect width="564" height="185" rx="20" fill="url(#glass)" stroke="url(#border)" stroke-width="1.4"/>
+      <rect x="22" y="22" width="44" height="44" rx="13" fill="#294567" stroke="#7BA6D0" stroke-opacity=".35"/>
+      <g transform="translate(33 34)" fill="none" stroke="#9FD6FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="22" height="20" rx="3"/><path d="M0 5H22M7 10L4 13 7 16M15 10L18 13 15 16"/></g>
+      <text x="82" y="50" fill="#BDDFFD" font-size="20" font-weight="600">Frontend</text>
+      <rect x="23" y="82" width="215" height="38" rx="10" fill="#0C172A" fill-opacity=".86" stroke="#D3AC54" stroke-opacity=".44"/>
+      <circle cx="40" cy="101" r="4.5" fill="#E7C75D"/><text x="54" y="108" fill="#F2F6FC" font-size="19">JavaScript</text>
+      <rect x="250" y="82" width="202" height="38" rx="10" fill="#0C172A" fill-opacity=".86" stroke="#B18CEB" stroke-opacity=".45"/>
+      <circle cx="267" cy="101" r="4.5" fill="#BCA1EC"/><text x="281" y="108" fill="#F2F6FC" font-size="19">Bootstrap 5</text>
+      <rect x="23" y="130" width="124" height="38" rx="10" fill="#0C172A" fill-opacity=".86" stroke="#B18CEB" stroke-opacity=".45"/>
+      <circle cx="40" cy="149" r="4.5" fill="#A99AEC"/><text x="54" y="156" fill="#F2F6FC" font-size="19">CSS</text>
+      <rect x="159" y="130" width="130" height="38" rx="10" fill="#0C172A" fill-opacity=".86" stroke="#D880B0" stroke-opacity=".45"/>
+      <circle cx="176" cy="149" r="4.5" fill="#DFA0C4"/><text x="190" y="156" fill="#F2F6FC" font-size="19">SCSS</text>
+    </g>
+    <!-- Data -->
+    <g transform="translate(24 230)">
+      <rect width="564" height="185" rx="20" fill="url(#glass)" stroke="url(#border)" stroke-width="1.4"/>
+      <rect x="22" y="22" width="44" height="44" rx="13" fill="#294567" stroke="#7BA6D0" stroke-opacity=".35"/>
+      <g transform="translate(33 33)" fill="none" stroke="#9FD6FF" stroke-width="1.8"><ellipse cx="11" cy="4" rx="11" ry="4"/><path d="M0 4v14c0 3 5 4 11 4s11-1 11-4V4M0 11c0 3 5 4 11 4s11-1 11-4"/></g>
+      <text x="82" y="50" fill="#BDDFFD" font-size="20" font-weight="600">Data &amp; Databases</text>
+      <rect x="23" y="83" width="231" height="38" rx="10" fill="#0C172A" fill-opacity=".86" stroke="#79A8DE" stroke-opacity=".46"/>
+      <circle cx="40" cy="102" r="4.5" fill="#9ACBFF"/><text x="54" y="109" fill="#F2F6FC" font-size="19">PostgreSQL</text>
+      <rect x="266" y="83" width="186" height="38" rx="10" fill="#0C172A" fill-opacity=".86" stroke="#6FBD8D" stroke-opacity=".48"/>
+      <circle cx="283" cy="102" r="4.5" fill="#8ED9A4"/><text x="297" y="109" fill="#F2F6FC" font-size="19">MongoDB</text>
+      <rect x="23" y="131" width="212" height="38" rx="10" fill="#0C172A" fill-opacity=".86" stroke="#D3AC54" stroke-opacity=".44"/>
+      <circle cx="40" cy="150" r="4.5" fill="#E7C75D"/><text x="54" y="157" fill="#F2F6FC" font-size="19">ClickHouse</text>
+    </g>
+    <!-- Build -->
+    <g transform="translate(612 230)">
+      <rect width="564" height="185" rx="20" fill="url(#glass)" stroke="url(#border)" stroke-width="1.4"/>
+      <rect x="22" y="22" width="44" height="44" rx="13" fill="#294567" stroke="#7BA6D0" stroke-opacity=".35"/>
+      <path d="M46 30L34 47H43L41 58 54 41H45Z" fill="none" stroke="#9FD6FF" stroke-width="1.8" stroke-linejoin="round"/>
+      <text x="82" y="50" fill="#BDDFFD" font-size="20" font-weight="600">Build Tooling</text>
+      <rect x="23" y="94" width="163" height="45" rx="12" fill="#0C172A" fill-opacity=".86" stroke="#D3AC54" stroke-opacity=".44"/>
+      <circle cx="41" cy="116.5" r="5" fill="#E7C75D"/>
+      <text x="56" y="124" fill="#F2F6FC" font-size="20">esbuild</text>
+    </g>
+  </g>
+</svg>
